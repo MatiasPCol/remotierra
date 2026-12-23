@@ -1,0 +1,5 @@
+project_id = "jrezxsntjjglugmmtake"
+
+[functions.importar-empleos]
+# La función revisa su propia clave (x-clave-importador), que vive en el Vault de la base.
+verify_jwt = false

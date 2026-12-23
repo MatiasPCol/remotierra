@@ -1,0 +1,9 @@
+# Lo que no se sube a Vercel. Las claves van aparte, como variables de entorno.
+.env*
+.claude
+.next
+node_modules
+pruebas
+supabase
+README.md
+*.tsbuildinfo
